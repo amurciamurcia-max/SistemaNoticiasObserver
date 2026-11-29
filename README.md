@@ -20,7 +20,7 @@ Tecnologías utilizadas
 
       UML
 
-    G  itHub
+      GitHub
 
 
 
@@ -66,5 +66,8 @@ Estructura del proyecto
 
 
 Autor
+
+
 Agustín Murcia 
+
 Estudiante de Ingeniería Informática
