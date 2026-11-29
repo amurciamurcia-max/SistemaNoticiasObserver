@@ -12,12 +12,19 @@ El sistema simula una plataforma de noticias donde varios reporteros generan inf
 
 Tecnologías utilizadas
 
+
 Java
+
 Visual Studio Code
+
 UML
+
 GitHub
+
 Patrón de diseño implementado
+
 Observer
+
 
 <img width="2096" height="2268" alt="Mermaid-preview" src="https://github.com/user-attachments/assets/30898da1-3e63-4582-9a2e-2dcf98e7792a" />
 
