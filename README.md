@@ -21,9 +21,8 @@ Esperando noticia: Reportero 1 - La bolsa ha caído
 Nueva noticia publicada:
 La bolsa ha caído
 
-Web - La bolsa ha caído
-TV - La bolsa ha caído
-App - La bolsa ha caído
+<img width="1147" height="423" alt="Reportero 1" src="https://github.com/user-attachments/assets/da29e979-433a-46b2-961f-2f14b473dea7" />
+
 Estructura del proyecto
 Observer.java
 Subject.java
