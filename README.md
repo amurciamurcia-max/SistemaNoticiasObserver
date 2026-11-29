@@ -14,13 +14,13 @@ El sistema simula una plataforma de noticias donde varios reporteros generan inf
 Tecnologías utilizadas
 
 
-Java
+  Java
 
-Visual Studio Code
+  Visual Studio Code
 
-UML
+  UML
 
-GitHub
+  GitHub
 
 
 
@@ -46,21 +46,21 @@ La bolsa ha caído
 Estructura del proyecto
 
 
-Observer.java
+  Observer.java
 
-Subject.java
+  Subject.java
 
-CentralNoticias.java
+  CentralNoticias.java
 
-Web.java
+  Web.java
 
-CanalTV.java
+  CanalTV.java
 
-AppMovil.java
+  AppMovil.java
 
-Reportero.java
+  Reportero.java
 
-Main.java
+  Main.java
 
 
 
