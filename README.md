@@ -1,7 +1,11 @@
 
 Sistema de Noticias - Patrón Observer
+
+
 Descripción
+
 Proyecto desarrollado en Java para implementar el patrón de comportamiento Observer.
+
 
 El sistema simula una plataforma de noticias donde varios reporteros generan información que debe ser distribuida automáticamente a distintos medios de difusión.
 
