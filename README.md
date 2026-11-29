@@ -15,11 +15,8 @@ Tecnologías utilizadas
 
 
       Java
-
       Visual Studio Code
-
       UML
-
       GitHub
 
 
@@ -48,19 +45,12 @@ Estructura del proyecto
 
 
       Observer.java
-
       Subject.java
-
       CentralNoticias.java
-
       Web.java
-
       CanalTV.java
-
       AppMovil.java
-
       Reportero.java
-
       Main.java
 
 
